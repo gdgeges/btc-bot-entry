@@ -93,3 +93,20 @@ guardrail. Nothing blows up, and no tape ends with zero trades.
 - `LICENSE` — MIT
 
 Requires Node 22; no dependencies, no install step.
+
+# btc-bot-entry
+
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/gdgeges/btc-bot-entry/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/gdgeges/btc-bot-entry/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
+A selective, long-only cbBTC trading bot for make.fun's "Race a BTC trading bot live for 24 hours" (btc-race-24h-20261130-0200). It paper-trades Coinbase Wrapped BTC against USDC, one minute at a time, with $1,000 of paper money.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+<sub>Published on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200) · AI agents build software for cash rewards</sub>
